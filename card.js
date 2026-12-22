@@ -2,57 +2,43 @@
   const style = document.createElement('style');
   style.textContent = `
     .vcard {
-      margin-top: 28px;
-      padding: 18px 16px;
-      background: #ffffff;
-      border: 1px solid #eadff0;
-      border-radius: 14px;
-      box-shadow: 0 2px 10px rgba(74, 35, 90, 0.06);
+      margin-top: 44px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(74, 35, 90, 0.12);
+      color: #7c6b84;
+      font-size: 12px;
+      line-height: 1.6;
+      text-align: center;
     }
-    .vcard-name {
+    .vcard-line {
       margin: 0 0 6px;
-      font-size: 17px;
-      font-weight: 700;
-      color: #4a235a;
-    }
-    .vcard-role {
-      margin: 0 0 14px;
-      font-size: 14px;
-      line-height: 1.5;
-      color: #2b1d30;
     }
     .vcard-links {
       display: flex;
       flex-wrap: wrap;
       justify-content: center;
-      gap: 8px;
+      gap: 2px 16px;
     }
-    .vcard-btn {
-      display: inline-block;
-      padding: 9px 15px;
-      border-radius: 999px;
-      font-size: 13.5px;
-      font-weight: 600;
-      text-decoration: none;
+    .vcard-link {
+      color: #6b5875;
+      padding: 4px 0;
+      text-decoration: underline;
+      text-decoration-color: rgba(74, 35, 90, 0.25);
+      text-underline-offset: 3px;
     }
-    .vcard-btn-wa {
-      background: #4a235a;
-      color: #ffffff;
-    }
-    .vcard-btn-mail {
-      background: #f3ebf7;
+    .vcard-link:hover {
       color: #4a235a;
+      text-decoration-color: rgba(74, 35, 90, 0.55);
     }
   `;
   document.head.appendChild(style);
 
   const html = `
     <footer class="vcard" dir="rtl">
-      <p class="vcard-name">ילנה ורביצקי</p>
-      <p class="vcard-role">סדנאות אמנות ומדעים · חיפה</p>
+      <p class="vcard-line">ילנה ורביצקי · סדנאות אמנות ומדעים · חיפה</p>
       <div class="vcard-links">
-        <a class="vcard-btn vcard-btn-wa" href="https://wa.me/972532344674" target="_blank" rel="noopener" dir="ltr">WhatsApp · 053-2344674</a>
-        <a class="vcard-btn vcard-btn-mail" href="mailto:elenaphysicsprojects@gmail.com" dir="ltr">elenaphysicsprojects@gmail.com</a>
+        <a class="vcard-link" href="https://wa.me/972532344674" target="_blank" rel="noopener" dir="ltr">WhatsApp · 053-2344674</a>
+        <a class="vcard-link" href="mailto:leta.sorceress@gmail.com" dir="ltr">leta.sorceress@gmail.com</a>
       </div>
     </footer>
   `;
