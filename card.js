@@ -52,7 +52,7 @@
       <p class="vcard-role">סדנאות אמנות ומדעים · חיפה</p>
       <div class="vcard-links">
         <a class="vcard-btn vcard-btn-wa" href="https://wa.me/972532344674" target="_blank" rel="noopener" dir="ltr">WhatsApp · 053-2344674</a>
-        <a class="vcard-btn vcard-btn-mail" href="mailto:leta.sorceress@gmail.com" dir="ltr">leta.sorceress@gmail.com</a>
+        <a class="vcard-btn vcard-btn-mail" href="mailto:elenaphysicsprojects@gmail.com" dir="ltr">elenaphysicsprojects@gmail.com</a>
       </div>
     </footer>
   `;
