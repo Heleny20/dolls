@@ -10,6 +10,7 @@
 * Дюймовочка: https://heleny20.github.io/dolls/littledoll1.html
 * Зайчик-на-пальчик: https://heleny20.github.io/dolls/rabbit.html
 * Куколка-брелок: https://heleny20.github.io/dolls/kuvadka1.html
+* Маленькая кукла в косынке: https://heleny20.github.io/dolls/littledoll2.html
 
 ## Как устроена папка
 
