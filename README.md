@@ -6,9 +6,10 @@
 
 ## Готовые страницы
 
-* Кукла-птичка (`בובת ציפור`): https://heleny20.github.io/dolls/bird.html
+* Кукла-птичка: https://heleny20.github.io/dolls/bird.html
 * Дюймовочка: https://heleny20.github.io/dolls/littledoll1.html
 * Зайчик-на-пальчик: https://heleny20.github.io/dolls/rabbit.html
+* Куколка-брелок: https://heleny20.github.io/dolls/kuvadka1.html
 
 ## Как устроена папка
 
