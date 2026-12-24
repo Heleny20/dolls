@@ -12,6 +12,7 @@
 * Куколка-брелок: https://heleny20.github.io/dolls/kuvadka1.html
 * Маленькая кукла в косынке: https://heleny20.github.io/dolls/littledoll2.html
 * Кукла-столбушка: https://heleny20.github.io/dolls/doll1.html
+* Простая кукла: https://heleny20.github.io/dolls/kuvadka.html
 
 ## Как устроена папка
 
