@@ -29,9 +29,9 @@
 
   const html = `
     <footer class="vcard" dir="rtl">
-      <p class="vcard-line">ילנה ורביצקי · סדנאות אמנות ומדעים · חיפה</p>
+      <p class="vcard-line">ילנה ורביצקי · סדנאות אמנות ומדעים · חיפה וקריות</p>
       <p class="vcard-contacts">
-        <span dir="ltr">WhatsApp · 053-2344674</span>
+        <span dir="ltr">WhatsApp · 050-8253062</span>
         <span dir="ltr">elenaphysicsprojects@gmail.com</span>
       </p>
     </footer>
