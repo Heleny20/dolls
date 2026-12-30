@@ -18,6 +18,7 @@
 * Кукла на карандаше: https://heleny20.github.io/dolls/ikea.html
 * Кукла из сосновых иголок: https://heleny20.github.io/dolls/pine.html
 * Кукла из фетра: https://heleny20.github.io/dolls/felt.html
+* Кукла с ручками-косами: https://heleny20.github.io/dolls/braidedhands.html
 
 ## Как устроена папка
 
