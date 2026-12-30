@@ -15,6 +15,8 @@
 * Простая кукла: https://heleny20.github.io/dolls/kuvadka.html
 * Отдарок на подарок: https://heleny20.github.io/dolls/gift.html
 * Кукла на ложке: https://heleny20.github.io/dolls/spoon.html
+* Кукла на карандаше: https://heleny20.github.io/dolls/ikea.html
+* Кукла из сосновых иголок: https://heleny20.github.io/dolls/pine.html
 
 ## Как устроена папка
 
