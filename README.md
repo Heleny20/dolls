@@ -13,6 +13,8 @@
 * Маленькая кукла в косынке: https://heleny20.github.io/dolls/littledoll2.html
 * Кукла-столбушка: https://heleny20.github.io/dolls/doll1.html
 * Простая кукла: https://heleny20.github.io/dolls/kuvadka.html
+* Отдарок на подарок: https://heleny20.github.io/dolls/gift.html
+* Кукла на ложке: https://heleny20.github.io/dolls/spoon.html
 
 ## Как устроена папка
 
